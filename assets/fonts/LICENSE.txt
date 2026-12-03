@@ -1,0 +1,14 @@
+Fonts in this directory are self-hosted Latin subsets downloaded from Google Fonts (fonts.gstatic.com) on 2026-12-02.
+
+archivo-var-latin.woff2
+  Archivo (variable: wdth 62-125, wght 100-900)
+  Copyright 2016 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  Licensed under the SIL Open Font License, Version 1.1.
+
+instrument-serif-italic-latin.woff2
+  Instrument Serif Italic
+  Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+  Licensed under the SIL Open Font License, Version 1.1.
+
+The full licence text is available at https://openfontlicense.org/open-font-license-official-text/
+Both fonts may be used, bundled and redistributed with this website under the OFL 1.1.
